@@ -1,0 +1,14 @@
+C:\Users\user1\Desktop\miri\תכנות\AlgorithmsTest\AlgorithmsTest\bin\Debug\net8.0\AlgorithmsTest.exe
+C:\Users\user1\Desktop\miri\תכנות\AlgorithmsTest\AlgorithmsTest\bin\Debug\net8.0\AlgorithmsTest.deps.json
+C:\Users\user1\Desktop\miri\תכנות\AlgorithmsTest\AlgorithmsTest\bin\Debug\net8.0\AlgorithmsTest.runtimeconfig.json
+C:\Users\user1\Desktop\miri\תכנות\AlgorithmsTest\AlgorithmsTest\bin\Debug\net8.0\AlgorithmsTest.dll
+C:\Users\user1\Desktop\miri\תכנות\AlgorithmsTest\AlgorithmsTest\bin\Debug\net8.0\AlgorithmsTest.pdb
+C:\Users\user1\Desktop\miri\תכנות\AlgorithmsTest\AlgorithmsTest\obj\Debug\net8.0\AlgorithmsTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user1\Desktop\miri\תכנות\AlgorithmsTest\AlgorithmsTest\obj\Debug\net8.0\AlgorithmsTest.AssemblyInfoInputs.cache
+C:\Users\user1\Desktop\miri\תכנות\AlgorithmsTest\AlgorithmsTest\obj\Debug\net8.0\AlgorithmsTest.AssemblyInfo.cs
+C:\Users\user1\Desktop\miri\תכנות\AlgorithmsTest\AlgorithmsTest\obj\Debug\net8.0\AlgorithmsTest.csproj.CoreCompileInputs.cache
+C:\Users\user1\Desktop\miri\תכנות\AlgorithmsTest\AlgorithmsTest\obj\Debug\net8.0\AlgorithmsTest.dll
+C:\Users\user1\Desktop\miri\תכנות\AlgorithmsTest\AlgorithmsTest\obj\Debug\net8.0\refint\AlgorithmsTest.dll
+C:\Users\user1\Desktop\miri\תכנות\AlgorithmsTest\AlgorithmsTest\obj\Debug\net8.0\AlgorithmsTest.pdb
+C:\Users\user1\Desktop\miri\תכנות\AlgorithmsTest\AlgorithmsTest\obj\Debug\net8.0\AlgorithmsTest.genruntimeconfig.cache
+C:\Users\user1\Desktop\miri\תכנות\AlgorithmsTest\AlgorithmsTest\obj\Debug\net8.0\ref\AlgorithmsTest.dll
