@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\user1\\Desktop\\miri\\תכנות\\AlgorithmsTest\\AlgorithmsTest\\AlgorithmsTest.csproj": {}
+    "C:\\Users\\user1\\Desktop\\miri\\תכנות\\מבחן באלגוריתמים\\AlgorithmsTest\\AlgorithmsTest\\AlgorithmsTest.csproj": {}
   },
   "projects": {
-    "C:\\Users\\user1\\Desktop\\miri\\תכנות\\AlgorithmsTest\\AlgorithmsTest\\AlgorithmsTest.csproj": {
+    "C:\\Users\\user1\\Desktop\\miri\\תכנות\\מבחן באלגוריתמים\\AlgorithmsTest\\AlgorithmsTest\\AlgorithmsTest.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user1\\Desktop\\miri\\תכנות\\AlgorithmsTest\\AlgorithmsTest\\AlgorithmsTest.csproj",
+        "projectUniqueName": "C:\\Users\\user1\\Desktop\\miri\\תכנות\\מבחן באלגוריתמים\\AlgorithmsTest\\AlgorithmsTest\\AlgorithmsTest.csproj",
         "projectName": "AlgorithmsTest",
-        "projectPath": "C:\\Users\\user1\\Desktop\\miri\\תכנות\\AlgorithmsTest\\AlgorithmsTest\\AlgorithmsTest.csproj",
+        "projectPath": "C:\\Users\\user1\\Desktop\\miri\\תכנות\\מבחן באלגוריתמים\\AlgorithmsTest\\AlgorithmsTest\\AlgorithmsTest.csproj",
         "packagesPath": "C:\\Users\\user1\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user1\\Desktop\\miri\\תכנות\\AlgorithmsTest\\AlgorithmsTest\\obj\\",
+        "outputPath": "C:\\Users\\user1\\Desktop\\miri\\תכנות\\מבחן באלגוריתמים\\AlgorithmsTest\\AlgorithmsTest\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

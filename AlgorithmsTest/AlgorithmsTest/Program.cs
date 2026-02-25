@@ -1,4 +1,6 @@
 ﻿
+using AlgorithmsTest;
+
 //1
 static List<int> MaxSumInSubarray(int[] arr)
 {
@@ -34,7 +36,19 @@ List<int> res = MaxSumInSubarray(arr);
 Console.WriteLine("The subarray that produces the maximum sum:");
 foreach (int i in res)
     Console.Write(i + " ");
+Console.WriteLine();
 
 //2
-
+Map map = new Map(20);
+map.Set(2, 6);
+map.Set(4, 8);
+map.Set(0, 7);
+map.SetAll(1);
+map.Set(2, 8);
+map.Set(11, 18);
+Console.WriteLine(map.Get(2));
+Console.WriteLine(map.Get(4));
+Console.WriteLine(map.Get(0));
+Console.WriteLine(map.Get(11));
+Console.WriteLine(map.Get(12));
 
