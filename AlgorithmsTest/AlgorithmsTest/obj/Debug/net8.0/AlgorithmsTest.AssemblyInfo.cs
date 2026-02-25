@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AlgorithmsTest")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+01e7f6c192b3887f64319f9be9e7b18609445e55")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+75726a833649b6528ba8384bf2d6d2a2e4970314")]
 [assembly: System.Reflection.AssemblyProductAttribute("AlgorithmsTest")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AlgorithmsTest")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
